@@ -33,6 +33,7 @@ opt-level = 3
 
 [profile.integration]
 inherits = "test"
+debug = "line-tables-only"
 package.helix-core.opt-level = 2
 package.helix-tui.opt-level = 2
 package.helix-term.opt-level = 2
